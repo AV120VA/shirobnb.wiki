@@ -1,4 +1,4 @@
-Welcome to the shirobnb wiki!
+Welcome to the ShiroBnb Wiki!
 
 API Router Documentation as well as examples of bodies and responses are in the read me!
 
