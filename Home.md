@@ -1,6 +1,6 @@
 Welcome to the shirobnb wiki!
 
-API Documentation as well as examples of bodies and responses are in the read me!
+API Router Documentation as well as examples of bodies and responses are in the read me!
 
 Redux State Pseudocode:
 
