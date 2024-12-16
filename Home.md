@@ -6,4 +6,4 @@ ShiroBnB currently supports full CRUD functionality for Spots. All spots are rea
 
 Redux State Pseudocode:
 
-All data will be normalized, such that an array like const example = [{id: 1, key: 'value'}, {id: 2, key: 'value}] will instead be an object where the array entries will be paired with a key of their own id like: const exampleObj = {1: {key: 'value'}, 2: {key: 'value'}}
+All data will be normalized, such that an array like const example = [{id: 1, key: 'value'}, {id: 2, key: 'value}] will instead be an object where the array entries will be paired with a key of their own id like: const exampleObj = {1: {key: 'value'}, 2: {key: 'value'}}. Any page specific data such as spotById will be stored as its respective key: spotById: {data: value}.
